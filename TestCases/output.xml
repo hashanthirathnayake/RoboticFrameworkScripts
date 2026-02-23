@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.11.8 on win32)" generated="2026-02-22T18:10:41.507596" rpa="false" schemaversion="5">
+<suite id="s1" name="RadioButtons" source="E:\Automation1\TestCases\RadioButtons.robot">
+<test id="s1-t1" name="Testing Radio Buttons and check boxes" line="10">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-22T18:10:46.691366" level="INFO">Opening browser 'chrome' to base url 'https://sauravsarkar-codersarcade.github.io/ca_automationpractice.com/'.</msg>
+<msg time="2026-02-22T18:10:47.707413" level="WARN">The chromedriver version (144.0.7559.96) detected in PATH at D:\python3.11.8\Scripts\chromedriver.exe might not be compatible with the detected chrome version (145.0.7632.76); currently, chromedriver 145.0.7632.77 is recommended for chrome 145.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-22T18:10:46.691366" elapsed="4.425685"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-22T18:10:51.159103" elapsed="0.230542"/>
+</kw>
+<kw name="Select Radio Button" owner="SeleniumLibrary">
+<msg time="2026-02-22T18:10:51.390439" level="INFO">Selecting 'female' from radio button 'gender'.</msg>
+<arg>gender</arg>
+<arg>female</arg>
+<doc>Sets the radio button group ``group_name`` to ``value``.</doc>
+<status status="PASS" start="2026-02-22T18:10:51.389943" elapsed="0.109649"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2026-02-22T18:10:51.499592" level="INFO">Selecting checkbox 'option1'.</msg>
+<arg>option1</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-22T18:10:51.499592" elapsed="0.066796"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2026-02-22T18:10:51.566388" level="INFO">Selecting checkbox 'option2'.</msg>
+<arg>option2</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-22T18:10:51.566388" elapsed="0.032656"/>
+</kw>
+<kw name="Unselect Checkbox" owner="SeleniumLibrary">
+<msg time="2026-02-22T18:10:51.614946" level="INFO">Unselecting checkbox 'option1'.</msg>
+<arg>option1</arg>
+<doc>Removes the selection of checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-22T18:10:51.614626" elapsed="0.033796"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-02-22T18:10:52.399494" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/radiobuttons.png"&gt;&lt;img src="screenshots/radiobuttons.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>screenshots/radiobuttons.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-02-22T18:10:51.648422" elapsed="0.751072"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-22T18:10:52.399494" elapsed="3.572435"/>
+</kw>
+<status status="PASS" start="2026-02-22T18:10:46.690444" elapsed="9.282085"/>
+</test>
+<status status="PASS" start="2026-02-22T18:10:41.512593" elapsed="14.461952"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="RadioButtons" id="s1" pass="1" fail="0" skip="0">RadioButtons</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-02-22T18:10:47.707413" level="WARN">The chromedriver version (144.0.7559.96) detected in PATH at D:\python3.11.8\Scripts\chromedriver.exe might not be compatible with the detected chrome version (145.0.7632.76); currently, chromedriver 145.0.7632.77 is recommended for chrome 145.*, so it is advised to delete the driver in PATH and retry</msg>
+</errors>
+</robot>
